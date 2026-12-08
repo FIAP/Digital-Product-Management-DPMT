@@ -16,6 +16,7 @@ Este repositório contém os materiais complementares divididos por fases, categ
 - [02 - Fundamentos de Estratégia](./Fase%201%20-%20Land/02%20-%20Fundamentos%20de%20Estrat%C3%A9gia)
 - [03 - Inteligência de Mercado](./Fase%201%20-%20Land/03%20-%20Intelig%C3%AAncia%20de%20Mercado)
 - [04 - Fundamentos e Práticas de Tecnologia](./Fase%201%20-%20Land/04%20-%20Fundamentos%20e%20Pr%C3%A1ticas%20de%20Tecnologia)
+  - [Aula 1 - Conceitos de Tecnologia - linguagens](./Fase%201%20-%20Land/04%20-%20Fundamentos%20e%20Pr%C3%A1ticas%20de%20Tecnologia/Aula%201%20-%20Conceitos%20de%20Tecnologia%20-%20linguagens)
 - [05 - Cultura de Inovação](./Fase%201%20-%20Land/05%20-%20Cultura%20de%20Inova%C3%A7%C3%A3o)
 
 ## [Fase 2 - Discover](./Fase%202%20-%20Discover)
@@ -27,6 +28,7 @@ Este repositório contém os materiais complementares divididos por fases, categ
 ## [Fase 3 - Build & Ship](./Fase%203%20-%20Build%20%26%20Ship)
 - [01 - Design de Produto](./Fase%203%20-%20Build%20%26%20Ship/01%20-%20Design%20de%20Produto)
 - [02 - Tecnologia, NoCode e LowCode](./Fase%203%20-%20Build%20%26%20Ship/02%20-%20Tecnologia%2C%20NoCode%20e%20LowCode)
+  - [Aula 2 - LowCode com ajuda do ChatGPT (AI sugerindo pequenos trechos de código para resolver problemas pontuais e integr](./Fase%203%20-%20Build%20%26%20Ship/02%20-%20Tecnologia%2C%20NoCode%20e%20LowCode/Aula%202%20-%20LowCode%20com%20ajuda%20do%20ChatGPT%20%28AI%20sugerindo%20pequenos%20trechos%20de%20c%C3%B3digo%20para%20resolver%20problemas%20pontuais%20e%20integr)
 - [03 - Gestão ágil de projetos de tecnologia](./Fase%203%20-%20Build%20%26%20Ship/03%20-%20Gest%C3%A3o%20%C3%A1gil%20de%20projetos%20de%20tecnologia)
 - [04 - Inteligência Artificial e Machine Learning em Produtos Digitais](./Fase%203%20-%20Build%20%26%20Ship/04%20-%20Intelig%C3%AAncia%20Artificial%20e%20Machine%20Learning%20em%20Produtos%20Digitais)
 
